@@ -21,3 +21,6 @@ jobs:
 
       - name: Compile Java
         run: ./gradlew compileJava
+
+      - name: Build, test and quality check
+        run: ./gradlew build
